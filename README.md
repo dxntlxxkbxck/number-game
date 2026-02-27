@@ -7,7 +7,7 @@
 	•	Кнопка «Начать заново» — сбрасывает массив и загадывает новое число
 	•	Мини-вызов: 10 попыток — блокировка input + сообщение о проигрыше
 
-🚀 Быстрый старт
+Быстрый старт
 npm create vite@latest number-game -- --template vanilla
 cd number-game
 npm install
